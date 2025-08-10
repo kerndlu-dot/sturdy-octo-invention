@@ -1,0 +1,64 @@
+{
+  "appName": "WC Locator",
+  "map": {
+    "title": "Nearby Toilets",
+    "noWCs": "No toilets found nearby",
+    "loading": "Loading toilets..."
+  },
+  "addWC": {
+    "title": "Add New Toilet",
+    "name": "Name",
+    "namePlaceholder": "Enter toilet name",
+    "rating": "Rating",
+    "description": "Description",
+    "descriptionPlaceholder": "Optional description",
+    "location": "Location",
+    "currentLocation": "Use current location",
+    "selectLocation": "Select location on map",
+    "photo": "Photo",
+    "takePhoto": "Take Photo",
+    "selectPhoto": "Select from Gallery",
+    "submit": "Add Toilet",
+    "success": "Toilet added successfully!",
+    "error": "Error adding toilet",
+    "nameRequired": "Name is required",
+    "locationRequired": "Location is required"
+  },
+  "wcDetails": {
+    "title": "Toilet Details",
+    "rating": "Rating",
+    "description": "Description",
+    "noDescription": "No description available",
+    "comments": "Comments",
+    "addComment": "Add Comment",
+    "directions": "Get Directions",
+    "share": "Share"
+  },
+  "comments": {
+    "title": "Comments",
+    "addComment": "Add Comment",
+    "yourComment": "Your comment",
+    "commentPlaceholder": "Share your experience...",
+    "yourRating": "Your rating",
+    "submit": "Submit",
+    "noComments": "No comments yet",
+    "success": "Comment added successfully!",
+    "error": "Error adding comment",
+    "commentRequired": "Comment is required"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "close": "Close",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry"
+  }
+}

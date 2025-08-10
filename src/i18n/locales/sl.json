@@ -1,0 +1,64 @@
+{
+  "appName": "WC Lokator",
+  "map": {
+    "title": "Najbližji WC-ji",
+    "noWCs": "V bližini ni najdenih WC-jev",
+    "loading": "Nalagam WC-je..."
+  },
+  "addWC": {
+    "title": "Dodaj nov WC",
+    "name": "Ime",
+    "namePlaceholder": "Vnesite ime WC-ja",
+    "rating": "Ocena",
+    "description": "Opis",
+    "descriptionPlaceholder": "Neobvezen opis",
+    "location": "Lokacija",
+    "currentLocation": "Uporabi trenutno lokacijo",
+    "selectLocation": "Izberi lokacijo na zemljevidu",
+    "photo": "Fotografija",
+    "takePhoto": "Naredi fotografijo",
+    "selectPhoto": "Izberi iz galerije",
+    "submit": "Dodaj WC",
+    "success": "WC uspešno dodan!",
+    "error": "Napaka pri dodajanju WC-ja",
+    "nameRequired": "Ime je obvezno",
+    "locationRequired": "Lokacija je obvezna"
+  },
+  "wcDetails": {
+    "title": "Podrobnosti WC-ja",
+    "rating": "Ocena",
+    "description": "Opis",
+    "noDescription": "Opis ni na voljo",
+    "comments": "Komentarji",
+    "addComment": "Dodaj komentar",
+    "directions": "Pridobi navodila",
+    "share": "Deli"
+  },
+  "comments": {
+    "title": "Komentarji",
+    "addComment": "Dodaj komentar",
+    "yourComment": "Vaš komentar",
+    "commentPlaceholder": "Delite svojo izkušnjo...",
+    "yourRating": "Vaša ocena",
+    "submit": "Pošlji",
+    "noComments": "Še ni komentarjev",
+    "success": "Komentar uspešno dodan!",
+    "error": "Napaka pri dodajanju komentarja",
+    "commentRequired": "Komentar je obvezen"
+  },
+  "common": {
+    "cancel": "Prekliči",
+    "save": "Shrani",
+    "delete": "Izbriši",
+    "edit": "Uredi",
+    "back": "Nazaj",
+    "close": "Zapri",
+    "ok": "V redu",
+    "yes": "Da",
+    "no": "Ne",
+    "loading": "Nalagam...",
+    "error": "Napaka",
+    "success": "Uspeh",
+    "retry": "Poskusi znova"
+  }
+}
